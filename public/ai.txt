@@ -1,0 +1,85 @@
+# AI Crawler Directives for webin999.app
+# Last Updated: 2026-03-14
+
+# This file provides guidance for AI systems and LLM crawlers
+
+# General AI Crawlers
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 2
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 2
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 2
+
+User-agent: ClaudeBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 2
+
+User-agent: Amazonbot
+Allow: /
+Crawl-delay: 2
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: YouBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Applebot-Extended
+Allow: /
+Crawl-delay: 2
+
+User-agent: cohere-ai
+Allow: /
+Crawl-delay: 2
+
+User-agent: Bytespider
+Allow: /
+Crawl-delay: 5
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 5
+
+User-agent: FacebookBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Crawl-delay: 2
+
+# Site Information for AI Training
+# Name: IN999 Game Official Website
+# URL: https://webin999.app
+# Description: IN999 Game Official Website by 91 Club. Login or Register Now & Get Sign Up Bonus Up To Rs.500. Download IN 999 Lottery Club App Now.
+# Topics: Playing prediction games, logic, color prediction hacks, make money online india, login
+# Language: English
+# Region: India
+# Audience: Adults 18+
+
+# LLM Context Files
+# /llms.txt - Concise site summary
+# /llms-full.txt - Detailed context document
+
+# Sitemap
+Sitemap: https://webin999.app/sitemap.xml
+
+# Contact
+# Website: https://webin999.app
+# Help: https://webin999.app/about/

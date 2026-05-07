@@ -1,0 +1,38 @@
+# Security Policy for webin999.app
+
+## Reporting a Vulnerability
+
+If you discover a security vulnerability, please report it to:
+- Email: security@webin999.app
+- Website: https://webin999.app/help/
+
+## Scope
+
+This security policy covers:
+- webin999.app website and all subdomains
+- Public-facing web content
+
+## Out of Scope
+
+- Third-party services (IN999 platform itself)
+- Social media accounts
+- Physical security
+
+## Response Timeline
+
+- Initial Response: Within 48 hours
+- Status Update: Within 7 days
+- Resolution: Varies based on severity
+
+## Safe Harbor
+
+We will not take legal action against researchers who:
+- Act in good faith
+- Avoid privacy violations
+- Do not disrupt services
+- Report findings responsibly
+
+## Contact
+
+Website: https://webin999.app
+Help Center: https://webin999.app/help/

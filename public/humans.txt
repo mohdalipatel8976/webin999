@@ -1,0 +1,30 @@
+# Humans behind webin999.app
+
+## Team
+
+- IN999 Web Team - Platform Maintenance
+- Marketing & SEO - Growth strategies
+- Content Team - Guides, Tricks & Updates
+
+## Site
+
+- Built with: Next.js 16, React, Tailwind CSS
+- Hosted on: Hostinger
+- Last Updated: March 2026
+
+## Purpose
+
+Providing the official registration portal, app downloads, and verified earning tricks (Win Go, Color Prediction) for the IN999 platform.
+
+## Contact
+
+Website: https://webin999.app
+Contact Us: https://webin999.app/contact-us/
+Help: https://t.me/+0iFBQ9ADJPgyMjU1
+
+## Standards
+
+- WCAG 2.1 Accessibility
+- Mobile-first Design
+- Core Web Vitals Optimized
+- E-E-A-T Compliant Content

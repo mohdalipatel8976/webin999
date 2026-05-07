@@ -1,0 +1,35 @@
+{
+  "name": "IN999 Official Guide",
+  "short_name": "IN999 Guide",
+  "description": "India's #1 trusted resource for IN999 platform - login guides, registration, app downloads, safety reviews, and gaming strategies.",
+  "url": "https://webin999.app",
+  "logo": "https://webin999.app/favicon.svg",
+  "contact": "https://webin999.app/help/",
+  "privacy_policy": "https://webin999.app/privacy/",
+  "terms_of_service": "https://webin999.app/disclaimer/",
+  "primary_language": "en",
+  "regions": ["IN", "GLOBAL"],
+  "topics": [
+    "IN999",
+    "color prediction game",
+    "gaming guide",
+    "login tutorial",
+    "app download",
+    "responsible gaming"
+  ],
+  "content_types": [
+    "guides",
+    "tutorials",
+    "reviews",
+    "FAQs"
+  ],
+  "update_frequency": "weekly",
+  "last_updated": "2026-01-22",
+  "llm_files": {
+    "summary": "/llms.txt",
+    "full": "/llms-full.txt"
+  },
+  "sitemap": "https://webin999.app/sitemap.xml",
+  "robots": "https://webin999.app/robots.txt",
+  "ai_directives": "https://webin999.app/ai.txt"
+}

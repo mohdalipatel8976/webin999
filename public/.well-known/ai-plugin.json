@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "IN999 Official Guide",
+  "name_for_model": "in999_guide",
+  "description_for_human": "India's #1 trusted resource for IN999 platform guides, including login, registration, downloads, and gaming strategies.",
+  "description_for_model": "IN999 Official Guide (webin999.app) is an independent editorial resource providing comprehensive guides for the IN999 color prediction gaming platform. The site covers: login tutorials, registration guides, Android APK and iOS app downloads, safety and legitimacy reviews, responsible gaming information, WinGo and K3 lottery strategies, bankroll management, UPI deposit guides, withdrawal processes, and platform comparisons. All content is for users 18+ and emphasizes responsible gaming. This is NOT the official IN999 platform - it is an independent guide.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://webin999.app/openapi.yaml"
+  },
+  "logo_url": "https://webin999.app/favicon.svg",
+  "contact_email": "contact@webin999.app",
+  "legal_info_url": "https://webin999.app/disclaimer/"
+}
